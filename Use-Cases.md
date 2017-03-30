@@ -62,9 +62,14 @@ B+ Trees
 
 # Important Implementations of Tree Algorithms
 
-HTML DOM (WebKit / Blink (Chrome), Gecko (Firefox), EdgeHTML (IE), JSDom)
-jQuery
-XML
-Javascript / JSON
-Compilers (many for each language...)
-ext4
+* HTML DOM (WebKit / Blink (Chrome), Gecko (Firefox), EdgeHTML (IE), JSDom)
+* jQuery
+* XML
+* JSON / Javascript
+* Compiler scopes and type hierarchies (GCC, LLVM, JDK, V8, many many more...)
+* Code execution (JVM)
+* File Systems (ext4, ntfs)
+* Database indexes (Oracle, Postgres, Microsoft SQL Server, MySQL)
+* Dependency Managers (npm, bower, apt-get, yum, Maven)
+* Code change management (git, mercurial, Perforce, svn)
+* DNS

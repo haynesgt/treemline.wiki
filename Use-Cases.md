@@ -31,6 +31,7 @@ Non-computing trees can be found, including various human organizations such as 
 Tree Building
 * parsing
 * code generation
+
 Tree traversal / search
 * html queries
 * source code history searches
@@ -39,10 +40,12 @@ Tree traversal / search
 * html styling
 * adding events to HTML DOM
 * creating indexes
+
 Subtree Replacement
 * html restructuring
 * code optimization
 * code generation
+
 Removing Cycles
 * Printing data
 * Routing
